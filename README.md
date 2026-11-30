@@ -107,6 +107,7 @@ GTA 6 has **61 cheats**. They unlock **after you finish the story** plus a chall
 ## GTA 6 Map
 
 - [MapGenie GTA 6 Interactive Map](https://mapgenie.io/grand-theft-auto-6): collectibles, activities and points of interest.
+- [GTA6 GPS](https://gta6gps.com): Free interactive map with 3,700+ locations, search and a found tracker, in 12 languages.
 - [How Big Is the GTA 6 Map?](docs/map.md): official comparisons vs community measurements.
 
 ## PC Release & GTA 6 Online Trackers
