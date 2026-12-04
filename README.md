@@ -108,6 +108,7 @@ GTA 6 has **61 cheats**. They unlock **after you finish the story** plus a chall
 
 - [MapGenie GTA 6 Interactive Map](https://mapgenie.io/grand-theft-auto-6): collectibles, activities and points of interest.
 - [How Big Is the GTA 6 Map?](docs/map.md): official comparisons vs community measurements.
+- [GTA 6 real places (What's On Miami)](https://whatsonmiami.com/vice-city/real-places/): the real Miami and Florida places matched to Vice City, each with a source link for the match and how sure it is.
 
 ## PC Release & GTA 6 Online Trackers
 
