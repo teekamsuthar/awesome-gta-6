@@ -121,6 +121,7 @@ GTA 6 has **61 cheats**. They unlock **after you finish the story** plus a chall
 - [GamesRadar+ Mission List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-mission-list/): every main objective and chapter.
 - [PowerPyx](https://www.powerpyx.com): trophy and achievement guides, 100% checklists.
 - [GTABase](https://www.gtabase.com/grand-theft-auto-vi/): vehicle, weapon and property database.
+- [GTA 6 Cheats (gtacheats6)](https://gtacheats6.com/): Fan reference for all 61 cheats with unlock requirements; controller combos are marked confirmed only when checked in-game.
 - [GTA Series Videos](https://www.youtube.com/@GTASeriesVideos): no-commentary video walkthroughs.
 - [Digital Foundry](https://www.youtube.com/@DigitalFoundry): PS5, PS5 Pro and Xbox Series X|S performance analysis.
 

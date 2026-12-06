@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-20",
+  "updated": "2026-12-07",
   "tiers": {
     "official": [
       {
@@ -135,6 +135,11 @@
         "url": "https://www.gtabase.com/grand-theft-auto-vi/",
         "description": "Vehicle, weapon and property database",
         "category": "database"
+      },
+      {
+        "name": "GTA 6 Cheats (gtacheats6)",
+        "url": "https://gtacheats6.com/",
+        "description": "Fan reference for all 61 GTA 6 cheats with unlock requirements; confirmed controller combos only."
       }
     ],
     "unconfirmed": [
