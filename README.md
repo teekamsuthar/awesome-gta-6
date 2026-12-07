@@ -107,6 +107,7 @@ GTA 6 has **61 cheats**. They unlock **after you finish the story** plus a chall
 ## GTA 6 Map
 
 - [MapGenie GTA 6 Interactive Map](https://mapgenie.io/grand-theft-auto-6): collectibles, activities and points of interest.
+- [Fully Ticked GTA 6 Map](https://fullyticked.com/map/): Free map on Rockstar's official Leonida map with 1,458 collectibles and 1,674 services, ticks saved on your device with no account.
 - [How Big Is the GTA 6 Map?](docs/map.md): official comparisons vs community measurements.
 
 ## PC Release & GTA 6 Online Trackers
