@@ -123,6 +123,7 @@ GTA 6 has **61 cheats**. They unlock **after you finish the story** plus a chall
 - [GTABase](https://www.gtabase.com/grand-theft-auto-vi/): vehicle, weapon and property database.
 - [GTA Series Videos](https://www.youtube.com/@GTASeriesVideos): no-commentary video walkthroughs.
 - [Digital Foundry](https://www.youtube.com/@DigitalFoundry): PS5, PS5 Pro and Xbox Series X|S performance analysis.
+- [ChechuLykaon YT (Spanish)](https://chechulykaonyt.pages.dev/): free Spanish Leonida map and chaptered guide, 156 verified discoveries with own captures/clips and a progress checker.
 
 ## Leaks, Rumors & Datamines
 
